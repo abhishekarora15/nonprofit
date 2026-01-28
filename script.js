@@ -385,5 +385,5 @@ window.formatDate = function(date) {
     return new Date(date).toLocaleDateString('en-US', options);
 };
 
-// Export functions for potential external use
-export { showNotification, isValidEmail };
+// Functions available globally on window object for external use
+// showNotification and isValidEmail are already available as window.showNotification and window.isValidEmail
